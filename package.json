@@ -1,0 +1,13 @@
+{
+  "name": "md-interpreter",
+  "version": "0.1.0",
+  "description": "Mini site d'interpréteur Markdown (éditeur + aperçu)",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -c-1 . -p 8000"
+  },
+  "keywords": ["markdown","preview","md"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Interpréteur Markdown — MD Interpreter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Interpréteur Markdown</h1>
+    <p>Écrivez votre Markdown à gauche, il est rendu à droite en temps réel.</p>
+  </header>
+  <main class="split">
+    <section class="editor">
+      <div class="toolbar">
+        <button id="sampleBtn">Exemple</button>
+        <button id="clearBtn">Effacer</button>
+        <button id="downloadBtn">Télécharger .md</button>
+      </div>
+      <textarea id="input" placeholder="Écrivez votre Markdown ici..."></textarea>
+    </section>
+    <section class="preview">
+      <div id="preview" class="content"></div>
+    </section>
+  </main>
+  <footer>
+    <small>Basé sur <a href="https://github.com/markedjs/marked" target="_blank" rel="noreferrer">marked</a> et <a href="https://github.com/cure53/DOMPurify" target="_blank" rel="noreferrer">DOMPurify</a></small>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
